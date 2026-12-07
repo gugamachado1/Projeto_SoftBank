@@ -4,15 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SoftBank</title>
-    <link rel="stylesheet" href="style.css">
+    <!--Integração CSS e JS-->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <!--Google Icons-->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
 </head>
 <body>
-    <header>
-        <div id="logoheader"><img src="assets/imagens/logo1.svg" alt="Logo SoftBank"></div>
-        <span class="material-symbols-outlined" id="simbolo-menu">
-            menu
-        </span>
+    <header id="header">
+        <div id="logo-menu">
+            <img src="assets/imagens/logo1.svg" alt="Logo SoftBank" id="logoheader">
+            <span class="material-symbols-outlined" id="simbolo-menu" onclick="clickMenu()">menu</span>
+        </div>
+        <menu id="itens">
+            <li>Vantagens</li>
+            <li>Cartões</li>
+            <li>Login</li>
+            <li id="conta">Abrir Conta</li>
+        </menu>
     </header>
 </body>
 </html>
