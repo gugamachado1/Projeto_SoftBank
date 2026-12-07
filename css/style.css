@@ -2,7 +2,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
 
-body {
+* {
     font-family: "Sora", Arial, Helvetica, sans-serif;
     margin: 0px;
     padding: 0px;
@@ -42,12 +42,6 @@ img#logoheader {
     font-size: 40px;
 }
 
-#simbolo-menu:hover {
-    transition: all 0.5s;
-    font-weight: 600;
-    cursor: pointer;
-}
-
 /*Configurações do Menu*/
 menu#itens {
     display: none;
@@ -82,4 +76,78 @@ menu#itens > #conta {
 
     font-size: 16px;
     font-weight: 600;
+}
+
+/*Configurações Main*/
+
+/*Hero Section*/
+#herosection {
+    background-color: var(--branco);
+}
+
+#herosection > img {
+    width: 100%;
+}
+
+#texto-hero {
+    text-align: center;
+    padding: 20px 0px 40px 0px;
+}
+
+p#selo {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+
+    margin-bottom: 20px;
+    padding: 10px 25px;
+    border-radius: 6px;
+
+    background-color: var(--verde)
+}
+
+#texto-hero > h1 {
+    font-size: 40px;
+    font-weight: 400;
+}
+
+#texto-hero > h1 > span {
+    font-weight: 700;
+    color: var(--roxocla);
+
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+p#texto {
+    margin: auto;
+    margin-bottom: 40px;
+
+    font-weight: 400;
+    font-size: 16px;
+    max-width: 400px;
+}
+
+a#button-hero {
+    display: block;
+
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+
+    color: var(--branco);
+    background-image: linear-gradient(to right, #6C3BFF, #4626A6);
+    padding: 12px 0px;
+    margin: auto;
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+    max-width: 350px;
+}
+
+a#link-vantagens {
+    color: var(--preto);
+    font-size: 16px;
+    font-weight: 500;
 }
